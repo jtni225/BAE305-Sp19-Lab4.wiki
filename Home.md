@@ -63,4 +63,5 @@ Part 3:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/high%20gain.png)
 
 # Discussion
-All of the circuits we created in this lab worked as expected. 
+All of the circuits we created in this lab worked as expected. The unity gain op-amp in part a showed an inverse, linear relationship beetween Vin and Vout. This makes sense as the circuit was designed to give a gain of x1. The moderate gain op-amp in part b showed increasing gain up until the amplifiers saturation point. The high gain amp in part c had the greatest gain, which can be seen by its steeper slope when compared to the other graphs.  
+The op amps we worked with can be considered symmetric, because the gain produced was equal in magnitude regardless of the polarity of the input voltage. 
