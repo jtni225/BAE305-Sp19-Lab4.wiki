@@ -1,6 +1,6 @@
 # Lab 4 - Op Amps
 
-# By: Amelia Bolin, James Nichols and Thomas Ruggles
+# By: Amelia Bolin and James Nichols
 # Summary
 
 # Materials
