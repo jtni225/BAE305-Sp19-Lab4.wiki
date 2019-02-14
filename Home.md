@@ -55,3 +55,14 @@ The materials used to construct the vehicle are as follows
 # Test Results
 
 # Discussion
+postive 15	
+Vin	Vout
+14.72	-12.63
+12.54	-12.45
+10.02	-9.95
+8.23	-8.16
+5.77	-5.72
+4.29	-4.25
+3.145	-3.116
+1.763	-1.742
+0	0
