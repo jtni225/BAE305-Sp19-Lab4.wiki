@@ -54,15 +54,13 @@ The materials used to construct the vehicle are as follows
 ![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/Circuit%203.jpg)
 # Test Results
 Part 1:   
-![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/part%201%20p15.png)
-![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/part%201%20n15.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/unity%20gain.png)
 
 Part 2:    
-![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/part2%20p15.png)
-![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/part%202%20n15.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/moderate%20gain.png)
 
 Part 3:  
-![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/part%203%20p15.png)
-![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/part%203%20n15.png)  
+![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/high%20gain.png)
 
 # Discussion
+All of the circuits we created in this lab worked as expected. 
