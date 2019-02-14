@@ -2,6 +2,7 @@
 
 # By: Amelia Bolin and James Nichols
 # Summary
+The purpose of this lab was to construct several circuits containing operational amplifiers and then to determine their saturation points. 3 op-amps were built and measured: a unity gain op-amp, a moderate gain op-amp, and a high-gain op amp. Input and output voltages for each amplifier were measured using a digital multimeter and graphed using excel. Saturation points were determined by finding the output voltage which no longer changed on increasing input voltage. 
 
 # Materials
 The materials used to construct the vehicle are as follows
