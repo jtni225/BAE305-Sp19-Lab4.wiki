@@ -37,7 +37,10 @@ The materials used to construct the vehicle are as follows
 1. DC Power Supply
 2. Digital Multimeter
 # Test Procedures
-1. The first Op Amp circuit was constructed and the power supply was turned on.
+1. The first Op Amp circuit was constructed, as shown below, and the power supply was turned on.
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/First%20Circuit.jpg)
+
 2. The voltage divider (Vc) was connected to the positive power supply (+15).
 3. The trim pot (variable resistor) was then adjusted to maximum resistance such that the input voltage (Vi) was zero.
 4. The trim pot was then slightly adjusted to increase the input voltage.
