@@ -19,6 +19,9 @@ The materials used to construct the vehicle are as follows
 # Assembly Procedures
 1. The two outputs of the DC power supply were both set to 15 volts.
 2. The ground of one of the outputs was then bridged with the power of the other output on the breadboard forcing that power output to then become the ground and forcing the ground of that same output to be -15 volts.
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/Power%20Bridge.jpg)
+
 3. The first Op Amp circuit was created following the schematic below.
 
 ![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/Lab%204%20Problem%201.png)
