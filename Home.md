@@ -17,11 +17,16 @@ The materials used to construct the vehicle are as follows
 10. Various wires
 11. Breadboard
 # Assembly Procedures
-1. 
+1. The two outputs of the DC power supply were both set to 15 volts.
+2. The ground of one of the outputs was then bridged with the power of the other output on the breadboard forcing that power output to then become the ground and forcing the ground of that same output to be -15 volts.
+3. The first Op Amp circuit was created following the schematic below.
+\
 ![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/Lab%204%20Problem%201.png)
-2. 
+4. The second Op Amp circuit was created following the schematic below.
+\
 ![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/Lab%204%20Problem%202.png)
-3. The motor assemblies are then attached to the bottom chassis plate by snapping them into the horizontal slots on each side of the plate, shown below. The wheels are then attached to the motors.
+5. The third Op Amp circuit was created following the schematic below.
+
 ![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/Lab%204%20Problem%203.png) 
 # Test Equipment
 1. DC Power Supply
