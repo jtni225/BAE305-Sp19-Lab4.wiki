@@ -47,7 +47,11 @@ The materials used to construct the vehicle are as follows
 5. Both the input voltage (Vi) and output voltage (Vo) were measured using the digital multimeter and the values were recorded.
 5. This process was repeated until the saturation point of the Op Amp, the point in which the output voltage no longer changed, was reached resulting in approximately eight data points.
 6. A plot was created showing the input versus output voltages.
-7. These steps were repeated for the second and third circuits.
+7. These steps were repeated for the second and third circuits, shown below.
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/Circuit%202.jpg)
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab4/blob/master/Circuit%203.jpg)
 # Test Results
 
 # Discussion
