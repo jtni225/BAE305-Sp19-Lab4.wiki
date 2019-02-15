@@ -65,5 +65,5 @@ Part 3:
 
 # Discussion
 All of the circuits we created in this lab worked as expected. The unity gain op-amp in part a showed an inverse, linear relationship beetween Vin and Vout. This makes sense as the circuit was designed to give a gain of x-1. The moderate gain op-amp in part b showed inverse, increasing gain up until the amplifiers saturation point. The high gain amp in part c had the greatest gain, which can be seen by its steeper slope when compared to the other graphs. 
-The saturation points we determined are the maximum voltages the op-amps can output, and occurs when the output is greater than the voltage source. Therefore, the gain of our op-amps was limited by the magnitude of our voltage source, which was set at +/- 15 V. 
+The saturation points we determined are the maximum voltages the op-amps can output, and occurs when the output is greater than the voltage source. Therefore, the gain of our op-amps was limited by the magnitude of our voltage source, which was set at +/- 15 V. As can be seen in the graphs, all the op-amps reached their maximum output voltage at or near to 15 V.
 The op amps we worked with can be considered symmetric, because the gain produced was equal in magnitude regardless of the polarity of the input voltage. 
